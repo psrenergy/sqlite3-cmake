@@ -1,8 +1,8 @@
 cmake_minimum_required(VERSION 3.17)
 
-set(SQLITE3_VERSION "3.53.4")
-set(SQLITE3_DOWNLOAD_URL "https://sqlite.org/2026/sqlite-amalgamation-3530400.zip")
-set(SQLITE3_SHA3_256 "628a44cfe82c66aed1ccbbe85a562d2e33ebe64b3288981ed76285612227934e")
+set(SQLITE3_VERSION "3.55.0")
+set(SQLITE3_DOWNLOAD_URL "https://sqlite.org/2026/sqlite-amalgamation-3550000.zip")
+set(SQLITE3_SHA3_256 "d1ae05ff834bde94ce8d795034d3727ea12fae09711b96703539ba580b824214")
 
 project(sqlite3 VERSION ${SQLITE3_VERSION} LANGUAGES C)
 
